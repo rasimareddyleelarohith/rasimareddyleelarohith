@@ -38,7 +38,7 @@
 ## Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,spring,react,js,html,css,mysql,postgres,aws,azure,docker,git,github,githubactions,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=java,c,spring,react,html,css,mysql,postgres,aws,azure,docker,git,github,githubactions,vscode,postman" />
 </p>
 
 ---
